@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "b4c254a051208a94a9e01d328908b95e862d54d42e012e067077ba8e2c37493f",
-      "source": {
-        "revision": "0b07f73bf49c04e338641fb414c31e57e130e746",
-        "path": "README.md",
-        "sha256": "9a08baba56768291b6dc4bf7a795658d62efad305a5bbcbbc4b1d9bca7271a0f",
-        "authors": [
-          "Scott R. Shannon"
-        ],
-        "locator": "Scott R. Shannon, OEIS A392530, revision twenty-eight, lines five through seven, second clause of the second comment, conjecture on all even numbers.",
-        "prior_credit": "Scott R. Shannon proposed this conjecture on February 21, 2026 after reporting finite evidence. The first ten thousand terms are his."
-      },
       "reading": {
         "en": {
           "statement": "Does every positive even integer $k$ occur as $a(n)$ for some $n\\ge1$ in Shannon’s sequence with coprime nonprime sums and products?",
@@ -35,7 +23,43 @@
           "title": "Shannon 的和与积互素且均非素数的数列能取遍正偶数吗？",
           "value": "判断每个正偶数是否迟早都能被选到。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero is outside the domain. The index can be arbitrarily large. There is no upper bound on the value.",
+        "correspondence": {
+          "conclusion": "Every positive even number appears at some positive index.",
+          "correspondence": "Reversal of the list preserves sum, product and membership. Eight works at the second step. For any later prefix let a prime exceed its sum plus its product plus two. Subtract the sum from the square of this prime to obtain an unused candidate larger than every earlier term. The new sum is a prime square. Neither the old product nor the candidate is divisible by this prime. The new product is composite since both factors exceed one. Thus eligible choices exist. The infimum selects their least member. A positive prefix always has a head, so the default zero is never queried. The evenness test restricts the value, with no parity condition built into the search. An occurrence is required for each such value individually.",
+          "definitions": "Positive integers index the terms. All candidates are positive integers, regardless of parity. A list stores a prefix with its newest element first. Its sum and product include every item of the prefix.",
+          "hypotheses": "Set $a(1)=1$ and for $j\\ge1$ write\n$$S_j=\\sum_{i=1}^j a(i),\\qquad P_j=\\prod_{i=1}^j a(i).$$\nFor each $n\\ge2$, take $a(n)$ to be the least positive integer $k$ absent from $a(1),\\ldots,a(n-1)$ such that\n$$\\gcd(S_{n-1}+k,P_{n-1}k)=1$$\nand neither $S_{n-1}+k$ nor $P_{n-1}k$ is prime. Both quantities include the candidate. The search ranges over all unused positive integers.",
+          "reviewer": "site-review-GIkGpNIjGSU6V3pOK78o6NKMjNkrdmbBjSGGBKxNtAI",
+          "scope": "Zero is outside the domain. The index can be arbitrarily large. There is no upper bound on the value.",
+          "source_statement": "Does every positive even integer $k$ occur as $a(n)$ for some $n\\ge1$ in Shannon’s sequence with coprime nonprime sums and products?"
+        },
+        "dependencies": "Natural numbers, finite lists, addition, membership, recursion, multiplication, gcd, primality, parity, existence of arbitrarily large primes and the infimum of a nonempty set of natural numbers.",
+        "domains": "Positive integers index the terms. All candidates are positive integers, regardless of parity. A list stores a prefix with its newest element first. Its sum and product include every item of the prefix.",
+        "evidence": {
+          "audit_sha256": "5cecb1a64a7233aa544dcd6df95a96d2586759454c0846a368b579f4148cc92b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "add13ffb575846cf5e2a726e9bf8d2f28891f93ed95dd4a07b2cb2c6dc3d3ce0"
+        },
+        "nonvacuity": "Two occurs at the fourth step. The finite observation covers a proper subset of the positive even integers.",
+        "preparer": "site-publication-0b07f73bf49c04e338641fb414c31e57e130e746",
+        "reviewer": "site-review-GIkGpNIjGSU6V3pOK78o6NKMjNkrdmbBjSGGBKxNtAI",
+        "source_sha256": "9a08baba56768291b6dc4bf7a795658d62efad305a5bbcbbc4b1d9bca7271a0f",
+        "target_digest": "b4c254a051208a94a9e01d328908b95e862d54d42e012e067077ba8e2c37493f"
+      },
+      "source": {
+        "authors": [
+          "Scott R. Shannon"
+        ],
+        "locator": "Scott R. Shannon, OEIS A392530, revision twenty-eight, lines five through seven, second clause of the second comment, conjecture on all even numbers.",
+        "path": "README.md",
+        "prior_credit": "Scott R. Shannon proposed this conjecture on February 21, 2026 after reporting finite evidence. The first ten thousand terms are his.",
+        "revision": "0b07f73bf49c04e338641fb414c31e57e130e746",
+        "sha256": "9a08baba56768291b6dc4bf7a795658d62efad305a5bbcbbc4b1d9bca7271a0f"
+      },
+      "state": "ready",
+      "target_digest": "b4c254a051208a94a9e01d328908b95e862d54d42e012e067077ba8e2c37493f"
     }
   }
 }
