@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-074332-7138-ShannonCoprimeNonprimeEvenCoverage",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b4c254a051208a94a9e01d328908b95e862d54d42e012e067077ba8e2c37493f",
+      "source": {
+        "revision": "0b07f73bf49c04e338641fb414c31e57e130e746",
+        "path": "README.md",
+        "sha256": "9a08baba56768291b6dc4bf7a795658d62efad305a5bbcbbc4b1d9bca7271a0f",
+        "authors": [
+          "Scott R. Shannon"
+        ],
+        "locator": "Scott R. Shannon, OEIS A392530, revision twenty-eight, lines five through seven, second clause of the second comment, conjecture on all even numbers.",
+        "prior_credit": "Scott R. Shannon proposed this conjecture on February 21, 2026 after reporting finite evidence. The first ten thousand terms are his."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every positive even integer $k$ occur as $a(n)$ for some $n\\ge1$ in Shannon’s sequence with coprime nonprime sums and products?",
+          "title": "Does Shannon’s sequence with coprime nonprime sums and products contain every positive even integer?",
+          "value": "Decide whether every positive even integer is eventually selected."
+        },
+        "zh": {
+          "statement": "在 Shannon 的和与积互素且均非素数的数列中，是否对每个正偶数 $k$ 都存在 $n\\ge1$ 使 $a(n)=k$？",
+          "title": "Shannon 的和与积互素且均非素数的数列能取遍正偶数吗？",
+          "value": "判断每个正偶数是否迟早都能被选到。"
+        }
+      }
+    }
+  }
 }
