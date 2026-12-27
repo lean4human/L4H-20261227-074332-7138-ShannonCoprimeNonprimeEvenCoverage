@@ -1,0 +1,133 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "I checked the one-term seed, the least legal second choice and the strict finite upper bound where relevant. The initial value is one, with initial sum and product both one. The two updated-total tests apply from the second term.",
+      "clause": "seed",
+      "conclusion": "The initial value is one, with initial sum and product both one. The two updated-total tests apply from the second term.",
+      "definitions": "The running sum and product are over the stored earlier terms, and the new candidate contributes to both. The initial value is one, with initial sum and product both one. The two updated-total tests apply from the second term.",
+      "dependencies": "I checked the exact Lean definitions, primality and gcd lemmas, and the original finite data where used. The initial value is one, with initial sum and product both one. The two updated-total tests apply from the second term.",
+      "hypotheses": "The least unused positive candidate is selected with coprimality and both nonprimality conditions on the updated totals. The initial value is one, with initial sum and product both one. The two updated-total tests apply from the second term.",
+      "nonvacuity": "Lean proves that later legal candidates always exist, and the finite replay gives all reported witnesses within its stated prefix. The initial value is one, with initial sum and product both one. The two updated-total tests apply from the second term.",
+      "quantifiers": "The values and valid indices are positive naturals, with the finite cutoffs imposed only in their stated clauses. The initial value is one, with initial sum and product both one. The two updated-total tests apply from the second term.",
+      "scope_and_credit": "I verified the source claim as written by Shannon and the separate linked program by De Vlieger. The initial value is one, with initial sum and product both one. The two updated-total tests apply from the second term.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the one-term seed, the least legal second choice and the strict finite upper bound where relevant. Every selected later value is the minimum of a nonempty set of positive unused naturals satisfying both arithmetic tests.",
+      "clause": "minimum",
+      "conclusion": "Every selected later value is the minimum of a nonempty set of positive unused naturals satisfying both arithmetic tests.",
+      "definitions": "The running sum and product are over the stored earlier terms, and the new candidate contributes to both. Every selected later value is the minimum of a nonempty set of positive unused naturals satisfying both arithmetic tests.",
+      "dependencies": "I checked the exact Lean definitions, primality and gcd lemmas, and the original finite data where used. Every selected later value is the minimum of a nonempty set of positive unused naturals satisfying both arithmetic tests.",
+      "hypotheses": "The least unused positive candidate is selected with coprimality and both nonprimality conditions on the updated totals. Every selected later value is the minimum of a nonempty set of positive unused naturals satisfying both arithmetic tests.",
+      "nonvacuity": "Lean proves that later legal candidates always exist, and the finite replay gives all reported witnesses within its stated prefix. Every selected later value is the minimum of a nonempty set of positive unused naturals satisfying both arithmetic tests.",
+      "quantifiers": "The values and valid indices are positive naturals, with the finite cutoffs imposed only in their stated clauses. Every selected later value is the minimum of a nonempty set of positive unused naturals satisfying both arithmetic tests.",
+      "scope_and_credit": "I verified the source claim as written by Shannon and the separate linked program by De Vlieger. Every selected later value is the minimum of a nonempty set of positive unused naturals satisfying both arithmetic tests.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the one-term seed, the least legal second choice and the strict finite upper bound where relevant. The exclusion checks the entire prior list. The new value is added only after deciding the minimum, so no positive index reuses an earlier term.",
+      "clause": "unused",
+      "conclusion": "The exclusion checks the entire prior list. The new value is added only after deciding the minimum, so no positive index reuses an earlier term.",
+      "definitions": "The running sum and product are over the stored earlier terms, and the new candidate contributes to both. The exclusion checks the entire prior list. The new value is added only after deciding the minimum, so no positive index reuses an earlier term.",
+      "dependencies": "I checked the exact Lean definitions, primality and gcd lemmas, and the original finite data where used. The exclusion checks the entire prior list. The new value is added only after deciding the minimum, so no positive index reuses an earlier term.",
+      "hypotheses": "The least unused positive candidate is selected with coprimality and both nonprimality conditions on the updated totals. The exclusion checks the entire prior list. The new value is added only after deciding the minimum, so no positive index reuses an earlier term.",
+      "nonvacuity": "Lean proves that later legal candidates always exist, and the finite replay gives all reported witnesses within its stated prefix. The exclusion checks the entire prior list. The new value is added only after deciding the minimum, so no positive index reuses an earlier term.",
+      "quantifiers": "The values and valid indices are positive naturals, with the finite cutoffs imposed only in their stated clauses. The exclusion checks the entire prior list. The new value is added only after deciding the minimum, so no positive index reuses an earlier term.",
+      "scope_and_credit": "I verified the source claim as written by Shannon and the separate linked program by De Vlieger. The exclusion checks the entire prior list. The new value is added only after deciding the minimum, so no positive index reuses an earlier term.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the one-term seed, the least legal second choice and the strict finite upper bound where relevant. The candidate is added to the previous partial sum. The test is on the updated sum and includes the candidate exactly once.",
+      "clause": "sum",
+      "conclusion": "The candidate is added to the previous partial sum. The test is on the updated sum and includes the candidate exactly once.",
+      "definitions": "The running sum and product are over the stored earlier terms, and the new candidate contributes to both. The candidate is added to the previous partial sum. The test is on the updated sum and includes the candidate exactly once.",
+      "dependencies": "I checked the exact Lean definitions, primality and gcd lemmas, and the original finite data where used. The candidate is added to the previous partial sum. The test is on the updated sum and includes the candidate exactly once.",
+      "hypotheses": "The least unused positive candidate is selected with coprimality and both nonprimality conditions on the updated totals. The candidate is added to the previous partial sum. The test is on the updated sum and includes the candidate exactly once.",
+      "nonvacuity": "Lean proves that later legal candidates always exist, and the finite replay gives all reported witnesses within its stated prefix. The candidate is added to the previous partial sum. The test is on the updated sum and includes the candidate exactly once.",
+      "quantifiers": "The values and valid indices are positive naturals, with the finite cutoffs imposed only in their stated clauses. The candidate is added to the previous partial sum. The test is on the updated sum and includes the candidate exactly once.",
+      "scope_and_credit": "I verified the source claim as written by Shannon and the separate linked program by De Vlieger. The candidate is added to the previous partial sum. The test is on the updated sum and includes the candidate exactly once.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the one-term seed, the least legal second choice and the strict finite upper bound where relevant. The candidate multiplies the previous partial product. The post-seed product is a positive integer greater than one.",
+      "clause": "product",
+      "conclusion": "The candidate multiplies the previous partial product. The post-seed product is a positive integer greater than one.",
+      "definitions": "The running sum and product are over the stored earlier terms, and the new candidate contributes to both. The candidate multiplies the previous partial product. The post-seed product is a positive integer greater than one.",
+      "dependencies": "I checked the exact Lean definitions, primality and gcd lemmas, and the original finite data where used. The candidate multiplies the previous partial product. The post-seed product is a positive integer greater than one.",
+      "hypotheses": "The least unused positive candidate is selected with coprimality and both nonprimality conditions on the updated totals. The candidate multiplies the previous partial product. The post-seed product is a positive integer greater than one.",
+      "nonvacuity": "Lean proves that later legal candidates always exist, and the finite replay gives all reported witnesses within its stated prefix. The candidate multiplies the previous partial product. The post-seed product is a positive integer greater than one.",
+      "quantifiers": "The values and valid indices are positive naturals, with the finite cutoffs imposed only in their stated clauses. The candidate multiplies the previous partial product. The post-seed product is a positive integer greater than one.",
+      "scope_and_credit": "I verified the source claim as written by Shannon and the separate linked program by De Vlieger. The candidate multiplies the previous partial product. The post-seed product is a positive integer greater than one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the one-term seed, the least legal second choice and the strict finite upper bound where relevant. Coprimality is the natural gcd being equal to one, using the two updated totals rather than using the bare candidate alone.",
+      "clause": "coprime",
+      "conclusion": "Coprimality is the natural gcd being equal to one, using the two updated totals rather than using the bare candidate alone.",
+      "definitions": "The running sum and product are over the stored earlier terms, and the new candidate contributes to both. Coprimality is the natural gcd being equal to one, using the two updated totals rather than using the bare candidate alone.",
+      "dependencies": "I checked the exact Lean definitions, primality and gcd lemmas, and the original finite data where used. Coprimality is the natural gcd being equal to one, using the two updated totals rather than using the bare candidate alone.",
+      "hypotheses": "The least unused positive candidate is selected with coprimality and both nonprimality conditions on the updated totals. Coprimality is the natural gcd being equal to one, using the two updated totals rather than using the bare candidate alone.",
+      "nonvacuity": "Lean proves that later legal candidates always exist, and the finite replay gives all reported witnesses within its stated prefix. Coprimality is the natural gcd being equal to one, using the two updated totals rather than using the bare candidate alone.",
+      "quantifiers": "The values and valid indices are positive naturals, with the finite cutoffs imposed only in their stated clauses. Coprimality is the natural gcd being equal to one, using the two updated totals rather than using the bare candidate alone.",
+      "scope_and_credit": "I verified the source claim as written by Shannon and the separate linked program by De Vlieger. Coprimality is the natural gcd being equal to one, using the two updated totals rather than using the bare candidate alone.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the one-term seed, the least legal second choice and the strict finite upper bound where relevant. Both updated natural totals must fail the primality predicate. After the seed the two totals are greater than one, giving composite totals.",
+      "clause": "nonprime",
+      "conclusion": "Both updated natural totals must fail the primality predicate. After the seed the two totals are greater than one, giving composite totals.",
+      "definitions": "The running sum and product are over the stored earlier terms, and the new candidate contributes to both. Both updated natural totals must fail the primality predicate. After the seed the two totals are greater than one, giving composite totals.",
+      "dependencies": "I checked the exact Lean definitions, primality and gcd lemmas, and the original finite data where used. Both updated natural totals must fail the primality predicate. After the seed the two totals are greater than one, giving composite totals.",
+      "hypotheses": "The least unused positive candidate is selected with coprimality and both nonprimality conditions on the updated totals. Both updated natural totals must fail the primality predicate. After the seed the two totals are greater than one, giving composite totals.",
+      "nonvacuity": "Lean proves that later legal candidates always exist, and the finite replay gives all reported witnesses within its stated prefix. Both updated natural totals must fail the primality predicate. After the seed the two totals are greater than one, giving composite totals.",
+      "quantifiers": "The values and valid indices are positive naturals, with the finite cutoffs imposed only in their stated clauses. Both updated natural totals must fail the primality predicate. After the seed the two totals are greater than one, giving composite totals.",
+      "scope_and_credit": "I verified the source claim as written by Shannon and the separate linked program by De Vlieger. Both updated natural totals must fail the primality predicate. After the seed the two totals are greater than one, giving composite totals.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the one-term seed, the least legal second choice and the strict finite upper bound where relevant. Each step after the seed prepends the selected value to the reversed prefix and reads the head as the new term.",
+      "clause": "update",
+      "conclusion": "Each step after the seed prepends the selected value to the reversed prefix and reads the head as the new term.",
+      "definitions": "The running sum and product are over the stored earlier terms, and the new candidate contributes to both. Each step after the seed prepends the selected value to the reversed prefix and reads the head as the new term.",
+      "dependencies": "I checked the exact Lean definitions, primality and gcd lemmas, and the original finite data where used. Each step after the seed prepends the selected value to the reversed prefix and reads the head as the new term.",
+      "hypotheses": "The least unused positive candidate is selected with coprimality and both nonprimality conditions on the updated totals. Each step after the seed prepends the selected value to the reversed prefix and reads the head as the new term.",
+      "nonvacuity": "Lean proves that later legal candidates always exist, and the finite replay gives all reported witnesses within its stated prefix. Each step after the seed prepends the selected value to the reversed prefix and reads the head as the new term.",
+      "quantifiers": "The values and valid indices are positive naturals, with the finite cutoffs imposed only in their stated clauses. Each step after the seed prepends the selected value to the reversed prefix and reads the head as the new term.",
+      "scope_and_credit": "I verified the source claim as written by Shannon and the separate linked program by De Vlieger. Each step after the seed prepends the selected value to the reversed prefix and reads the head as the new term.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the one-term seed, the least legal second choice and the strict finite upper bound where relevant. Coverage is only for positive even natural values. Zero is excluded by the positive lower bound on the value.",
+      "clause": "even",
+      "conclusion": "Coverage is only for positive even natural values. Zero is excluded by the positive lower bound on the value.",
+      "definitions": "The running sum and product are over the stored earlier terms, and the new candidate contributes to both. Coverage is only for positive even natural values. Zero is excluded by the positive lower bound on the value.",
+      "dependencies": "I checked the exact Lean definitions, primality and gcd lemmas, and the original finite data where used. Coverage is only for positive even natural values. Zero is excluded by the positive lower bound on the value.",
+      "hypotheses": "The least unused positive candidate is selected with coprimality and both nonprimality conditions on the updated totals. Coverage is only for positive even natural values. Zero is excluded by the positive lower bound on the value.",
+      "nonvacuity": "Lean proves that later legal candidates always exist, and the finite replay gives all reported witnesses within its stated prefix. Coverage is only for positive even natural values. Zero is excluded by the positive lower bound on the value.",
+      "quantifiers": "The values and valid indices are positive naturals, with the finite cutoffs imposed only in their stated clauses. Coverage is only for positive even natural values. Zero is excluded by the positive lower bound on the value.",
+      "scope_and_credit": "I verified the source claim as written by Shannon and the separate linked program by De Vlieger. Coverage is only for positive even natural values. Zero is excluded by the positive lower bound on the value.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "I checked the one-term seed, the least legal second choice and the strict finite upper bound where relevant. A witness is an actual sequence term equal to the specified even value. For the finite target the witness is bounded by ten thousand; for the conjecture it is unbounded.",
+      "clause": "occurs",
+      "conclusion": "A witness is an actual sequence term equal to the specified even value. For the finite target the witness is bounded by ten thousand; for the conjecture it is unbounded.",
+      "definitions": "The running sum and product are over the stored earlier terms, and the new candidate contributes to both. A witness is an actual sequence term equal to the specified even value. For the finite target the witness is bounded by ten thousand; for the conjecture it is unbounded.",
+      "dependencies": "I checked the exact Lean definitions, primality and gcd lemmas, and the original finite data where used. A witness is an actual sequence term equal to the specified even value. For the finite target the witness is bounded by ten thousand; for the conjecture it is unbounded.",
+      "hypotheses": "The least unused positive candidate is selected with coprimality and both nonprimality conditions on the updated totals. A witness is an actual sequence term equal to the specified even value. For the finite target the witness is bounded by ten thousand; for the conjecture it is unbounded.",
+      "nonvacuity": "Lean proves that later legal candidates always exist, and the finite replay gives all reported witnesses within its stated prefix. A witness is an actual sequence term equal to the specified even value. For the finite target the witness is bounded by ten thousand; for the conjecture it is unbounded.",
+      "quantifiers": "The values and valid indices are positive naturals, with the finite cutoffs imposed only in their stated clauses. A witness is an actual sequence term equal to the specified even value. For the finite target the witness is bounded by ten thousand; for the conjecture it is unbounded.",
+      "scope_and_credit": "I verified the source claim as written by Shannon and the separate linked program by De Vlieger. A witness is an actual sequence term equal to the specified even value. For the finite target the witness is bounded by ten thousand; for the conjecture it is unbounded.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "add13ffb575846cf5e2a726e9bf8d2f28891f93ed95dd4a07b2cb2c6dc3d3ce0",
+  "repository": "lean4human/L4H-20261227-074332-7138-ShannonCoprimeNonprimeEvenCoverage",
+  "reviewer_operation": "site-review-GIkGpNIjGSU6V3pOK78o6NKMjNkrdmbBjSGGBKxNtAI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared all assigned clauses, the exact frozen Lean file and manuscript, and both publication languages to the source. The seed, greedy recurrence, updated totals and all boundary cases are preserved. The source expresses a tentative unbounded conjecture. The frozen target asks for every positive even value and any positive witnessing index. Infinite valid continuation and the finite checks do not settle the occurrence assertion.",
+  "source_digest": "9a08baba56768291b6dc4bf7a795658d62efad305a5bbcbbc4b1d9bca7271a0f",
+  "target_id": "proposition"
+}

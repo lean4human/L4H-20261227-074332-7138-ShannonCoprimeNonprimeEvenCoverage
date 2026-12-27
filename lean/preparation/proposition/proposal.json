@@ -1,0 +1,129 @@
+{
+  "clauses": [
+    {
+      "excerpt": "a(1) = 1",
+      "id": "seed",
+      "lean_fragment": "| 1 => [1]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "smallest unused number",
+      "id": "minimum",
+      "lean_fragment": "sInf {k : ℕ | 1 ≤ k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "unused number",
+      "id": "unused",
+      "lean_fragment": "k ∉ xs",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(1) + ... + a(n)",
+      "id": "sum",
+      "lean_fragment": "xs.sum + k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(1) * ... * a(n)",
+      "id": "product",
+      "lean_fragment": "xs.prod * k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is coprime to the product",
+      "id": "coprime",
+      "lean_fragment": "Nat.Coprime (xs.sum + k) (xs.prod * k)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "both the sum and product are nonprime",
+      "id": "nonprime",
+      "lean_fragment": "¬ Nat.Prime (xs.sum + k) ∧ ¬ Nat.Prime (xs.prod * k)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for n > 1",
+      "id": "update",
+      "lean_fragment": "shannonNext xs :: xs",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "all even numbers",
+      "id": "even",
+      "lean_fragment": "∀ k : ℕ, 1 ≤ k → k % 2 = 0",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "sequence contains all even numbers",
+      "id": "occurs",
+      "lean_fragment": "∃ n : ℕ, 1 ≤ n ∧ shannonTerm n = k",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-0b07f73bf49c04e338641fb414c31e57e130e746",
+  "reading": {
+    "en": {
+      "contribution": "Decide whether every positive even integer is eventually selected.",
+      "credit": "Scott R. Shannon proposed this conjecture on February 21, 2026 after reporting finite evidence. The first ten thousand terms are his.",
+      "motivation": "Eight appears before two. Many other small even numbers must wait while larger numbers are chosen. Could one wait forever?",
+      "statement": "Does every positive even integer $k$ occur as $a(n)$ for some $n\\ge1$ in Shannon’s sequence with coprime nonprime sums and products?",
+      "title": "Does Shannon’s sequence with coprime nonprime sums and products contain every positive even integer?"
+    },
+    "zh": {
+      "contribution": "判断每个正偶数是否迟早都能被选到。",
+      "credit": "Scott R. Shannon 于 2026 年 2 月 21 日报告有限计算结果，继而提出这个猜想。前一万项的数表也由他提供。",
+      "motivation": "八出现在二之前，许多小偶数也要等到更大的数之后才出现。会不会有个正偶数始终选不到？",
+      "statement": "在 Shannon 的和与积互素且均非素数的数列中，是否对每个正偶数 $k$ 都存在 $n\\ge1$ 使 $a(n)=k$？",
+      "title": "Shannon 的和与积互素且均非素数的数列能取遍正偶数吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-074332-7138-ShannonCoprimeNonprimeEvenCoverage",
+  "review_scope": {
+    "boundary_cases": "Zero is outside the domain. The index can be arbitrarily large. There is no upper bound on the value.",
+    "correspondence": {
+      "conclusion": "Every positive even number appears at some positive index.",
+      "correspondence": "Reversal of the list preserves sum, product and membership. Eight works at the second step. For any later prefix let a prime exceed its sum plus its product plus two. Subtract the sum from the square of this prime to obtain an unused candidate larger than every earlier term. The new sum is a prime square. Neither the old product nor the candidate is divisible by this prime. The new product is composite since both factors exceed one. Thus eligible choices exist. The infimum selects their least member. A positive prefix always has a head, so the default zero is never queried. The evenness test restricts the value, with no parity condition built into the search. An occurrence is required for each such value individually.",
+      "definitions": "Positive integers index the terms. All candidates are positive integers, regardless of parity. A list stores a prefix with its newest element first. Its sum and product include every item of the prefix.",
+      "hypotheses": "Set $a(1)=1$ and for $j\\ge1$ write\n$$S_j=\\sum_{i=1}^j a(i),\\qquad P_j=\\prod_{i=1}^j a(i).$$\nFor each $n\\ge2$, take $a(n)$ to be the least positive integer $k$ absent from $a(1),\\ldots,a(n-1)$ such that\n$$\\gcd(S_{n-1}+k,P_{n-1}k)=1$$\nand neither $S_{n-1}+k$ nor $P_{n-1}k$ is prime. Both quantities include the candidate. The search ranges over all unused positive integers.",
+      "reviewer": "site-review-GIkGpNIjGSU6V3pOK78o6NKMjNkrdmbBjSGGBKxNtAI",
+      "scope": "Zero is outside the domain. The index can be arbitrarily large. There is no upper bound on the value.",
+      "source_statement": "Does every positive even integer $k$ occur as $a(n)$ for some $n\\ge1$ in Shannon’s sequence with coprime nonprime sums and products?"
+    },
+    "dependencies": "Natural numbers, finite lists, addition, membership, recursion, multiplication, gcd, primality, parity, existence of arbitrarily large primes and the infimum of a nonempty set of natural numbers.",
+    "domains": "Positive integers index the terms. All candidates are positive integers, regardless of parity. A list stores a prefix with its newest element first. Its sum and product include every item of the prefix.",
+    "nonvacuity": "Two occurs at the fourth step. The finite observation covers a proper subset of the positive even integers.",
+    "preparer": "site-publication-0b07f73bf49c04e338641fb414c31e57e130e746",
+    "reviewer": "site-review-GIkGpNIjGSU6V3pOK78o6NKMjNkrdmbBjSGGBKxNtAI",
+    "source_sha256": "9a08baba56768291b6dc4bf7a795658d62efad305a5bbcbbc4b1d9bca7271a0f",
+    "target_digest": "b4c254a051208a94a9e01d328908b95e862d54d42e012e067077ba8e2c37493f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Scott R. Shannon"
+    ],
+    "locator": "Scott R. Shannon, OEIS A392530, revision twenty-eight, lines five through seven, second clause of the second comment, conjecture on all even numbers.",
+    "path": "README.md",
+    "prior_credit": "Scott R. Shannon proposed this conjecture on February 21, 2026 after reporting finite evidence. The first ten thousand terms are his.",
+    "revision": "0b07f73bf49c04e338641fb414c31e57e130e746",
+    "sha256": "9a08baba56768291b6dc4bf7a795658d62efad305a5bbcbbc4b1d9bca7271a0f"
+  },
+  "source_digest": "9a08baba56768291b6dc4bf7a795658d62efad305a5bbcbbc4b1d9bca7271a0f",
+  "sources": {
+    "README.md": {
+      "sha256": "9a08baba56768291b6dc4bf7a795658d62efad305a5bbcbbc4b1d9bca7271a0f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\nimport Mathlib.Order.Lattice.Nat\n\nnoncomputable def shannonNext (xs : List ℕ) : ℕ :=\n  sInf {k : ℕ | 1 ≤ k ∧ k ∉ xs ∧\n    Nat.Coprime (xs.sum + k) (xs.prod * k) ∧\n    ¬ Nat.Prime (xs.sum + k) ∧ ¬ Nat.Prime (xs.prod * k)}\n\nnoncomputable def shannonPrefix : ℕ → List ℕ\n  | 0 => []\n  | 1 => [1]\n  | n + 2 =>\n    let xs := shannonPrefix (n + 1)\n    shannonNext xs :: xs\n\nnoncomputable def shannonTerm (n : ℕ) : ℕ :=\n  (shannonPrefix n).headD 0\n\ndef wishpool_target_prop : Prop :=\n  ∀ k : ℕ, 1 ≤ k → k % 2 = 0 → ∃ n : ℕ, 1 ≤ n ∧ shannonTerm n = k\n",
+    "state": "preparing",
+    "target_digest": "b4c254a051208a94a9e01d328908b95e862d54d42e012e067077ba8e2c37493f"
+  },
+  "target_id": "proposition"
+}
